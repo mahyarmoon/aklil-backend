@@ -12,7 +12,7 @@ djangorestframework = "^3.14.0"
 django-environ = "^0.10.0"
 psycopg2-binary = "^2.9.7"
 djangorestframework-simplejwt = "^5.3.0"
-phonenumbers = "^8.13.19"
+phonenumbers = "^9.0.18"
 django-phonenumber-field = "^7.1.0"
 
 [tool.poetry.group.dev.dependencies]
